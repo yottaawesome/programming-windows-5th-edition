@@ -10,13 +10,13 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 
 ## Changes
 
-All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK. An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed, and a separate crash in Chapter 10's PoePoem sample has also been fixed. I've also updated the projects to remove some deprecated compiler options that were causing noisy warnings. If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
+All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK. An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed, and a separate crash in Chapter 10's PoePoem sample has also been fixed. I've also updated the projects to remove deprecated compiler options that were causing noisy warnings. If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
 
 ## Considerations
 
 Most samples still function (credit to Microsoft and their emphasis on backwards compatibility), but some do not, particularly in Chapter 16 due to the requirement of hardware with 256-bit display pallete. Needless to say, decades after these samples were written, such hardware now exists mostly as a historical note of a bygone era in computing.
 
-Some samples generate deprecation and security warnings upon compilation, and I strongly recommend you heed those warnings if you intend to use any code in production. Remember that despite backwards compatibility, this is still decades old Win32 code from the era of Windows 98 -- always consult the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes, as some APIs may have since been deprecated, had their behaviour modified, or removed entirely in newer versions of Windows.
+Some samples generate deprecation and security warnings upon compilation, and I strongly recommend you heed those warnings if you intend to use any code in production. The main offenders are `GetVersion()` and various unsafe C-string manipulation functions. However, despite backwards compatibility, this is still decades old Win32 code from the era of Windows 98 -- always consult the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes, as some APIs may have since been deprecated, had their behaviour modified, or removed entirely in newer versions of Windows.
 
 ## Additional resources
 

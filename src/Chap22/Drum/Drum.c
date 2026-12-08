@@ -12,7 +12,7 @@
 #include "resource.h"
 
 LRESULT CALLBACK WndProc   (HWND, UINT, WPARAM, LPARAM) ;
-BOOL    CALLBACK AboutProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK AboutProc (HWND, UINT, WPARAM, LPARAM) ;
                             
 void  DrawRectangle (HDC, int, int, DWORD *, DWORD *) ;
 void  ErrorMessage  (HWND, TCHAR *, TCHAR *) ;
@@ -95,7 +95,7 @@ int WINAPI WinMain (HINSTANCE hInstance, HINSTANCE hPrevInstance,
           TranslateMessage (&msg) ;
           DispatchMessage (&msg) ;
      }
-     return msg.wParam ;
+     return (int) msg.wParam ;
 }
 
 LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
@@ -413,7 +413,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                Ellipse (hdc, (x + 40) * cxChar, (2 * y + 3) * cyChar / 4,
                     (x + 41) * cxChar, (2 * y + 5) * cyChar / 4);
                
-               iIndexLast = wParam ;
+               iIndexLast = (int) wParam ;
                SelectObject (hdc, GetStockObject (BLACK_BRUSH)) ;
           }
           
@@ -451,7 +451,8 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      return DefWindowProc (hwnd, message, wParam, lParam) ;
 }
 
-BOOL CALLBACK AboutProc (HWND hDlg, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK AboutProc (HWND hDlg, UINT message,
+                            WPARAM wParam, LPARAM lParam)
 {
      switch (message)
      {

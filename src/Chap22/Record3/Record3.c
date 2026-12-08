@@ -6,7 +6,7 @@
 #include <windows.h>
 #include "..\\record1\\resource.h"
 
-BOOL CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
 
 TCHAR szAppName [] = TEXT ("Record3") ;
 
@@ -37,7 +37,8 @@ BOOL mciExecute (LPCTSTR szCommand)
      return error == 0 ;
 }
 
-BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK DlgProc (HWND hwnd, UINT message,
+                          WPARAM wParam, LPARAM lParam)
 {
      static BOOL bRecording, bPlaying, bPaused ;
      

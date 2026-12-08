@@ -8,7 +8,7 @@
 
 #define INP_BUFFER_SIZE 16384
 
-BOOL CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
 
 TCHAR szAppName [] = TEXT ("Record1") ;
 
@@ -36,7 +36,8 @@ void ReverseMemory (BYTE * pBuffer, int iLength)
      }
 }
 
-BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK DlgProc (HWND hwnd, UINT message,
+                          WPARAM wParam, LPARAM lParam)
 {
      static BOOL         bRecording, bPlaying, bReverse, bPaused,
                          bEnding, bTerminating ;
@@ -93,7 +94,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                waveform.cbSize          = 0 ;
                
                if (waveInOpen (&hWaveIn, WAVE_MAPPER, &waveform, 
-                               (DWORD) hwnd, 0, CALLBACK_WINDOW))
+                               (DWORD_PTR) hwnd, 0, CALLBACK_WINDOW))
                {
                     free (pBuffer1) ;
                     free (pBuffer2) ;
@@ -145,7 +146,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                waveform.cbSize          = 0 ;
                
                if (waveOutOpen (&hWaveOut, WAVE_MAPPER, &waveform, 
-                                (DWORD) hwnd, 0, CALLBACK_WINDOW))
+                                (DWORD_PTR) hwnd, 0, CALLBACK_WINDOW))
                {
                     MessageBeep (MB_ICONEXCLAMATION) ;
                     MessageBox (hwnd, szOpenError, szAppName,
@@ -204,7 +205,8 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                waveform.wBitsPerSample  = 8 ;
                waveform.cbSize          = 0 ;
                
-               if (waveOutOpen (&hWaveOut, 0, &waveform, (DWORD) hwnd, 0,
+               if (waveOutOpen (&hWaveOut, 0, &waveform,
+                                (DWORD_PTR) hwnd, 0,
                                            CALLBACK_WINDOW))
                {
                     MessageBeep (MB_ICONEXCLAMATION) ;

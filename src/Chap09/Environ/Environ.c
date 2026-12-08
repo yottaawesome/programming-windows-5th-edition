@@ -106,7 +106,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                               cxChar * 16 + GetSystemMetrics (SM_CXVSCROLL),
                               cyChar * 5,
                               hwnd, (HMENU) ID_LIST,
-                              (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE),
+                              (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE),
                               NULL) ;
           
           hwndText = CreateWindow (TEXT ("static"), NULL,
@@ -114,7 +114,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                               cxChar, cyChar, 
                               GetSystemMetrics (SM_CXSCREEN), cyChar,
                               hwnd, (HMENU) ID_TEXT,
-                              (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE),
+                              (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE),
                               NULL) ;
 
           FillListBox (hwndList) ;

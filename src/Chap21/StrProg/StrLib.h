@@ -13,9 +13,10 @@
 #define MAX_STRINGS 256
 #define MAX_LENGTH  64
 
-     // The callback function type definition uses generic strings
+     // Callback function types for ANSI and Unicode strings
 
-typedef BOOL (CALLBACK * GETSTRCB) (PCTSTR, PVOID) ;
+typedef BOOL (CALLBACK * GETSTRCBA) (PCSTR, PVOID) ;
+typedef BOOL (CALLBACK * GETSTRCBW) (PCWSTR, PVOID) ;
 
      // Each function has ANSI and Unicode versions
 
@@ -25,16 +26,18 @@ EXPORT BOOL CALLBACK AddStringW (PCWSTR) ;
 EXPORT BOOL CALLBACK DeleteStringA (PCSTR) ;
 EXPORT BOOL CALLBACK DeleteStringW (PCWSTR) ;
 
-EXPORT int CALLBACK GetStringsA (GETSTRCB, PVOID) ;
-EXPORT int CALLBACK GetStringsW (GETSTRCB, PVOID) ;
+EXPORT int CALLBACK GetStringsA (GETSTRCBA, PVOID) ;
+EXPORT int CALLBACK GetStringsW (GETSTRCBW, PVOID) ;
 
      // Use the correct version depending on the UNICODE identifier
 
 #ifdef UNICODE
+#define GETSTRCB     GETSTRCBW
 #define AddString    AddStringW
 #define DeleteString DeleteStringW
 #define GetStrings   GetStringsW
 #else
+#define GETSTRCB     GETSTRCBA
 #define AddString    AddStringA
 #define DeleteString DeleteStringA
 #define GetStrings   GetStringsA

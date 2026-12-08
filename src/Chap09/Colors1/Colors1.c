@@ -71,7 +71,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      switch (message)
      {
      case WM_CREATE :
-          hInstance = (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE) ;
+          hInstance = (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE) ;
           
                // Create the white-rectangle window against which the 
                // scroll bars will be positioned. The child window ID is 9.
@@ -90,7 +90,8 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                                              WS_CHILD | WS_VISIBLE | 
                                              WS_TABSTOP | SBS_VERT,
                                              0, 0, 0, 0, 
-                                             hwnd, (HMENU) i, hInstance, NULL) ;
+                                             hwnd, (HMENU) (INT_PTR) i,
+                                             hInstance, NULL) ;
                
                SetScrollRange (hwndScroll[i], SB_CTL, 0, 255, FALSE) ;
                SetScrollPos   (hwndScroll[i], SB_CTL, 0, FALSE) ;
@@ -101,7 +102,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                hwndLabel [i] = CreateWindow (TEXT ("static"), szColorLabel[i],
                                              WS_CHILD | WS_VISIBLE | SS_CENTER,
                                              0, 0, 0, 0, 
-                                             hwnd, (HMENU) (i + 3), 
+                                             hwnd, (HMENU) (INT_PTR) (i + 3),
                                              hInstance, NULL) ;
                
                     // The three color-value text fields have IDs 6, 7, 
@@ -110,11 +111,11 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                hwndValue [i] = CreateWindow (TEXT ("static"), TEXT ("0"),
                                              WS_CHILD | WS_VISIBLE | SS_CENTER,
                                              0, 0, 0, 0,
-                                             hwnd, (HMENU) (i + 6), 
+                                             hwnd, (HMENU) (INT_PTR) (i + 6),
                                              hInstance, NULL) ;
                
-               OldScroll[i] = (WNDPROC) SetWindowLong (hwndScroll[i], 
-                                             GWL_WNDPROC, (LONG) ScrollProc) ;
+               OldScroll[i] = (WNDPROC) SetWindowLongPtr (hwndScroll[i],
+                                           GWLP_WNDPROC, (LONG_PTR) ScrollProc) ;
                
                hBrush[i] = CreateSolidBrush (crPrim[i]) ;
           }
@@ -156,7 +157,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
           return 0 ;
           
      case WM_VSCROLL :
-          i = GetWindowLong ((HWND) lParam, GWL_ID) ;
+          i = GetDlgCtrlID ((HWND) lParam) ;
           
           switch (LOWORD (wParam))
           {
@@ -195,18 +196,18 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
           SetWindowText (hwndValue[i], szBuffer) ;
           
           DeleteObject ((HBRUSH) 
-               SetClassLong (hwnd, GCL_HBRBACKGROUND, (LONG) 
+               SetClassLongPtr (hwnd, GCLP_HBRBACKGROUND, (LONG_PTR)
                     CreateSolidBrush (RGB (color[0], color[1], color[2])))) ;
           
           InvalidateRect (hwnd, &rcColor, TRUE) ;
           return 0 ;
           
      case WM_CTLCOLORSCROLLBAR :
-          i = GetWindowLong ((HWND) lParam, GWL_ID) ;
+          i = GetDlgCtrlID ((HWND) lParam) ;
           return (LRESULT) hBrush[i] ;
                
      case WM_CTLCOLORSTATIC :
-          i = GetWindowLong ((HWND) lParam, GWL_ID) ;
+          i = GetDlgCtrlID ((HWND) lParam) ;
                
           if (i >= 3 && i <= 8)    // static text controls
           {
@@ -223,7 +224,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                
      case WM_DESTROY :
           DeleteObject ((HBRUSH)
-               SetClassLong (hwnd, GCL_HBRBACKGROUND, (LONG) 
+               SetClassLongPtr (hwnd, GCLP_HBRBACKGROUND, (LONG_PTR)
                     GetStockObject (WHITE_BRUSH))) ;
                
           for (i = 0 ; i < 3 ; i++)
@@ -239,7 +240,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
 LRESULT CALLBACK ScrollProc (HWND hwnd, UINT message, 
                              WPARAM wParam, LPARAM lParam)
 {
-     int id = GetWindowLong (hwnd, GWL_ID) ;
+     int id = GetDlgCtrlID (hwnd) ;
           
      switch (message)
      {

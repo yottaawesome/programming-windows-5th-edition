@@ -10,8 +10,8 @@
 #define ID_TIMER         1
 
 LRESULT CALLBACK WndProc   (HWND, UINT, WPARAM, LPARAM) ;
-BOOL    CALLBACK MainDlg   (HWND, UINT, WPARAM, LPARAM) ;
-BOOL    CALLBACK ServerDlg (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK MainDlg   (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK ServerDlg (HWND, UINT, WPARAM, LPARAM) ;
 
 void ChangeSystemTime (HWND hwndEdit, ULONG ulTime) ;
 void FormatUpdatedTime (HWND hwndEdit, SYSTEMTIME * pstOld, 
@@ -102,7 +102,8 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      return DefWindowProc (hwnd, message, wParam, lParam) ;
 }
 
-BOOL CALLBACK MainDlg (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK MainDlg (HWND hwnd, UINT message,
+                          WPARAM wParam, LPARAM lParam)
 {
      static char   szIPAddr[32] = { "132.163.135.130" } ;
      static HWND   hwndButton, hwndEdit ;
@@ -198,7 +199,7 @@ BOOL CALLBACK MainDlg (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                GetWindowText (hwndButton, szOKLabel, sizeof (szOKLabel) /
                                                      sizeof (TCHAR)) ;
                SetWindowText (hwndButton, TEXT ("Cancel")) ;
-               SetWindowLong (hwndButton, GWL_ID, IDCANCEL) ;
+               SetWindowLongPtr (hwndButton, GWLP_ID, IDCANCEL) ;
                return TRUE ;
 
           case IDCANCEL:
@@ -206,7 +207,7 @@ BOOL CALLBACK MainDlg (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                sock = 0 ;
                WSACleanup () ;
                SetWindowText (hwndButton, szOKLabel) ;
-               SetWindowLong (hwndButton, GWL_ID, IDOK) ;
+               SetWindowLongPtr (hwndButton, GWLP_ID, IDOK) ;
 
                KillTimer (hwnd, ID_TIMER) ;
                EditPrintf (hwndEdit, TEXT ("\r\nSocket closed.\r\n")) ;
@@ -286,7 +287,8 @@ BOOL CALLBACK MainDlg (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      return FALSE ;
 }
 
-BOOL CALLBACK ServerDlg (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK ServerDlg (HWND hwnd, UINT message,
+                            WPARAM wParam, LPARAM lParam)
 {
      static char * szServer ;
      static WORD   wServer = IDC_SERVER1 ;

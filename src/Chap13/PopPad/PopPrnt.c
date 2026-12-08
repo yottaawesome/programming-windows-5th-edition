@@ -9,7 +9,8 @@
 BOOL bUserAbort ;
 HWND hDlgPrint ;
 
-BOOL CALLBACK PrintDlgProc (HWND hDlg, UINT msg, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK PrintDlgProc (HWND hDlg, UINT msg,
+                               WPARAM wParam, LPARAM lParam)
 {
      switch (msg)
      {
@@ -81,7 +82,8 @@ BOOL PopPrntPrintFile (HINSTANCE hInst, HWND hwnd, HWND hwndEdit,
      if (!PrintDlg (&pd))
           return TRUE ;
      
-     if (0 == (iTotalLines = SendMessage (hwndEdit, EM_GETLINECOUNT, 0, 0)))
+     if (0 == (iTotalLines = (int) SendMessage (
+                                      hwndEdit, EM_GETLINECOUNT, 0, 0)))
           return TRUE ;
 
           // Calculate necessary metrics for file 

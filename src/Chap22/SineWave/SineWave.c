@@ -14,7 +14,7 @@
 #define OUT_BUFFER_SIZE  4096
 #define PI                  3.14159
 
-BOOL CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
 
 TCHAR szAppName [] = TEXT ("SineWave") ;
 
@@ -45,7 +45,8 @@ VOID FillBuffer (PBYTE pBuffer, int iFreq)
      }
 }
 
-BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK DlgProc (HWND hwnd, UINT message,
+                          WPARAM wParam, LPARAM lParam)
 {
      static BOOL         bShutOff, bClosing ;
      static HWAVEOUT     hWaveOut ;
@@ -136,7 +137,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                     waveformat.cbSize          = 0 ;
                          
                     if (waveOutOpen (&hWaveOut, WAVE_MAPPER, &waveformat,
-                                     (DWORD) hwnd, 0, CALLBACK_WINDOW)
+                                     (DWORD_PTR) hwnd, 0, CALLBACK_WINDOW)
                               != MMSYSERR_NOERROR)
                     {
                          free (pWaveHdr1) ;

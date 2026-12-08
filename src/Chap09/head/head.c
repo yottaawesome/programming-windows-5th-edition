@@ -89,7 +89,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                               cxChar * 13 + GetSystemMetrics (SM_CXVSCROLL),
                               cyChar * 10,
                               hwnd, (HMENU) ID_LIST,
-                              (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE),
+                              (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE),
                               NULL) ;
 
           GetCurrentDirectory (MAX_PATH + 1, szBuffer) ;
@@ -98,11 +98,11 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                               WS_CHILDWINDOW | WS_VISIBLE | SS_LEFT,
                               cxChar, cyChar, cxChar * MAX_PATH, cyChar,
                               hwnd, (HMENU) ID_TEXT,
-                              (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE),
+                              (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE),
                               NULL) ;
           
-          OldList = (WNDPROC) SetWindowLong (hwndList, GWL_WNDPROC,
-                                               (LPARAM) ListProc) ;
+          OldList = (WNDPROC) SetWindowLongPtr (hwndList, GWLP_WNDPROC,
+                                               (LONG_PTR) ListProc) ;
           
           SendMessage (hwndList, LB_DIR, DIRATTR, (LPARAM) TEXT ("*.*")) ;
           return 0 ;

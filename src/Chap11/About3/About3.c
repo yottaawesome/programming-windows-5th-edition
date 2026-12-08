@@ -7,7 +7,7 @@
 #include "resource.h"
 
 LRESULT CALLBACK WndProc (HWND, UINT, WPARAM, LPARAM) ;
-BOOL    CALLBACK AboutDlgProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK AboutDlgProc (HWND, UINT, WPARAM, LPARAM) ;
 LRESULT CALLBACK EllipPushWndProc (HWND, UINT, WPARAM, LPARAM) ;
 
 int WINAPI WinMain (HINSTANCE hInstance, HINSTANCE hPrevInstance,
@@ -92,8 +92,8 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      return DefWindowProc (hwnd, message, wParam, lParam) ;
 }
 
-BOOL CALLBACK AboutDlgProc (HWND hDlg, UINT message, 
-                            WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK AboutDlgProc (HWND hDlg, UINT message,
+                               WPARAM wParam, LPARAM lParam)
 {
      switch (message)
      {
@@ -149,7 +149,7 @@ LRESULT CALLBACK EllipPushWndProc (HWND hwnd, UINT message,
                                              // fall through
      case WM_LBUTTONUP :
           SendMessage (GetParent (hwnd), WM_COMMAND,
-               GetWindowLong (hwnd, GWL_ID), (LPARAM) hwnd) ;
+               GetDlgCtrlID (hwnd), (LPARAM) hwnd) ;
           return 0 ;
      }
      return DefWindowProc (hwnd, message, wParam, lParam) ;

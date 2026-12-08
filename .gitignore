@@ -7,3 +7,5 @@ Release/
 *.ncb
 *.user
 .vs/
+
+x64/

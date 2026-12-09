@@ -918,7 +918,8 @@ HDIB DibCopyFromPackedDib (BITMAPINFO * pPackedDib)
 
           if (iBitCount <= 8)
           {
-               dwColorSize = (1 << iBitCount) * sizeof (RGBTRIPLE) ;
+               dwColorSize = (DWORD) (((DWORD_PTR) 1 << iBitCount) *
+                                      sizeof (RGBTRIPLE)) ;
           }
           else
                dwColorSize = 0 ;
@@ -931,8 +932,9 @@ HDIB DibCopyFromPackedDib (BITMAPINFO * pPackedDib)
           }
           else if (pPackedDib->bmiHeader.biBitCount <= 8)
           {
-               dwColorSize = (1 << pPackedDib->bmiHeader.biBitCount) * 
-                                                       sizeof (RGBQUAD) ;
+               dwColorSize = (DWORD) (((DWORD_PTR) 1 <<
+                                  pPackedDib->bmiHeader.biBitCount) *
+                                  sizeof (RGBQUAD)) ;
           }
           else
           {

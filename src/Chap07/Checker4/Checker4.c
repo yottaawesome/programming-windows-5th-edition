@@ -76,8 +76,8 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                     hwndChild[x][y] = CreateWindow (szChildClass, NULL,
                               WS_CHILDWINDOW | WS_VISIBLE,
                               0, 0, 0, 0,
-                              hwnd, (HMENU) (y << 8 | x),
-                              (HINSTANCE) GetWindowLong (hwnd, GWL_HINSTANCE),
+                              hwnd, (HMENU) (INT_PTR) (y << 8 | x),
+                              (HINSTANCE) GetWindowLongPtr (hwnd, GWLP_HINSTANCE),
                               NULL) ;
           return 0 ;
                
@@ -166,7 +166,7 @@ LRESULT CALLBACK ChildWndProc (HWND hwnd, UINT message,
                // For focus messages, invalidate the window for repaint
           
      case WM_SETFOCUS:
-          idFocus = GetWindowLong (hwnd, GWL_ID) ;
+          idFocus = GetDlgCtrlID (hwnd) ;
 
                // Fall through
 

@@ -6,7 +6,7 @@
 #include <windows.h>
 #include "..\\record1\\resource.h"
 
-BOOL CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
+INT_PTR CALLBACK DlgProc (HWND, UINT, WPARAM, LPARAM) ;
 
 TCHAR szAppName [] = TEXT ("Record2") ;
 
@@ -31,7 +31,8 @@ void ShowError (HWND hwnd, DWORD dwError)
      MessageBox (hwnd, szErrorStr, szAppName, MB_OK | MB_ICONEXCLAMATION) ;
 }
 
-BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
+INT_PTR CALLBACK DlgProc (HWND hwnd, UINT message,
+                          WPARAM wParam, LPARAM lParam)
 {
      static BOOL       bRecording, bPlaying, bPaused ;
      static TCHAR      szFileName[] = TEXT ("record2.wav") ;
@@ -63,7 +64,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                
                dwError = mciSendCommand (0, MCI_OPEN, 
                                    MCI_WAIT | MCI_OPEN_TYPE | MCI_OPEN_ELEMENT,
-                                   (DWORD) (LPMCI_OPEN_PARMS) &mciOpen) ;
+                                   (DWORD_PTR) &mciOpen) ;
                if (dwError != 0)
                {
                     ShowError (hwnd, dwError) ;
@@ -75,12 +76,12 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                
                     // Begin recording
                
-               mciRecord.dwCallback = (DWORD) hwnd ;
+               mciRecord.dwCallback = (DWORD_PTR) hwnd ;
                mciRecord.dwFrom     = 0 ;
                mciRecord.dwTo       = 0 ;
                
                mciSendCommand (wDeviceID, MCI_RECORD, MCI_NOTIFY,
-                               (DWORD) (LPMCI_RECORD_PARMS) &mciRecord) ;
+                               (DWORD_PTR) &mciRecord) ;
                
                     // Enable and disable buttons
                
@@ -100,7 +101,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                mciGeneric.dwCallback = 0 ;
                
                mciSendCommand (wDeviceID, MCI_STOP, MCI_WAIT,
-                               (DWORD) (LPMCI_GENERIC_PARMS) &mciGeneric) ;
+                               (DWORD_PTR) &mciGeneric) ;
                
                     // Save the file
 
@@ -108,12 +109,12 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                mciSave.lpfilename = szFileName ;
                
                mciSendCommand (wDeviceID, MCI_SAVE, MCI_WAIT | MCI_SAVE_FILE,
-                               (DWORD) (LPMCI_SAVE_PARMS) &mciSave) ;
+                               (DWORD_PTR) &mciSave) ;
                
                     // Close the waveform device
                
                mciSendCommand (wDeviceID, MCI_CLOSE, MCI_WAIT,
-                               (DWORD) (LPMCI_GENERIC_PARMS) &mciGeneric) ;
+                               (DWORD_PTR) &mciGeneric) ;
                
                     // Enable and disable buttons
                
@@ -138,7 +139,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                
                dwError = mciSendCommand (0, MCI_OPEN,
                                          MCI_WAIT | MCI_OPEN_ELEMENT,
-                                         (DWORD) (LPMCI_OPEN_PARMS) &mciOpen) ;
+                                         (DWORD_PTR) &mciOpen) ;
                
                if (dwError != 0)
                {
@@ -151,12 +152,12 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                
                     // Begin playing
                
-               mciPlay.dwCallback = (DWORD) hwnd ;
+               mciPlay.dwCallback = (DWORD_PTR) hwnd ;
                mciPlay.dwFrom     = 0 ;
                mciPlay.dwTo       = 0 ;
                
                mciSendCommand (wDeviceID, MCI_PLAY, MCI_NOTIFY,
-                               (DWORD) (LPMCI_PLAY_PARMS) &mciPlay) ;
+                               (DWORD_PTR) &mciPlay) ;
                
                     // Enable and disable buttons
                
@@ -177,7 +178,7 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                     mciGeneric.dwCallback = 0 ;
                     
                     mciSendCommand (wDeviceID, MCI_PAUSE, MCI_WAIT,
-                                    (DWORD) (LPMCI_GENERIC_PARMS) & mciGeneric);
+                                    (DWORD_PTR) &mciGeneric) ;
                     
                     SetDlgItemText (hwnd, IDC_PLAY_PAUSE, TEXT ("Resume")) ;
                     bPaused = TRUE ;
@@ -185,12 +186,12 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                else
                          // Begin playing again
                {
-                    mciPlay.dwCallback = (DWORD) hwnd ;
+                    mciPlay.dwCallback = (DWORD_PTR) hwnd ;
                     mciPlay.dwFrom     = 0 ;
                     mciPlay.dwTo       = 0 ;
                     
                     mciSendCommand (wDeviceID, MCI_PLAY, MCI_NOTIFY,
-                                    (DWORD) (LPMCI_PLAY_PARMS) &mciPlay) ;
+                                    (DWORD_PTR) &mciPlay) ;
                     
                     SetDlgItemText (hwnd, IDC_PLAY_PAUSE, TEXT ("Pause")) ;
                     bPaused = FALSE ;
@@ -204,10 +205,10 @@ BOOL CALLBACK DlgProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
                mciGeneric.dwCallback = 0 ;
                
                mciSendCommand (wDeviceID, MCI_STOP, MCI_WAIT,
-                               (DWORD) (LPMCI_GENERIC_PARMS) &mciGeneric) ;
+                               (DWORD_PTR) &mciGeneric) ;
                
                mciSendCommand (wDeviceID, MCI_CLOSE, MCI_WAIT,
-                               (DWORD) (LPMCI_GENERIC_PARMS) &mciGeneric) ;
+                               (DWORD_PTR) &mciGeneric) ;
                
                     // Enable and disable buttons
                

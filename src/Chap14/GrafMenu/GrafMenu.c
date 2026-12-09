@@ -127,7 +127,7 @@ void AddHelpToSys (HINSTANCE hInstance, HWND hwnd)
      hMenu = GetSystemMenu (hwnd, FALSE);
      hBitmap = StretchBitmap (LoadBitmap (hInstance, TEXT ("BitmapHelp"))) ;
      AppendMenu (hMenu, MF_SEPARATOR, 0, NULL) ;
-     AppendMenu (hMenu, MF_BITMAP, IDM_HELP, (PTSTR) (LONG) hBitmap) ;
+     AppendMenu (hMenu, MF_BITMAP, IDM_HELP, (PTSTR) hBitmap) ;
 }
 
 /*----------------------------------------------
@@ -144,13 +144,13 @@ HMENU CreateMyMenu (HINSTANCE hInstance)
      
      hMenuPopup = LoadMenu (hInstance, TEXT ("MenuFile")) ;
      hBitmap = StretchBitmap (LoadBitmap (hInstance, TEXT ("BitmapFile"))) ;
-     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (int) hMenuPopup,
-                        (PTSTR) (LONG) hBitmap) ;
+     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (UINT_PTR) hMenuPopup,
+                        (PTSTR) hBitmap) ;
      
      hMenuPopup = LoadMenu (hInstance, TEXT ("MenuEdit")) ;
      hBitmap = StretchBitmap (LoadBitmap (hInstance, TEXT ("BitmapEdit"))) ;
-     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (int) hMenuPopup,
-                        (PTSTR) (LONG) hBitmap) ;
+     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (UINT_PTR) hMenuPopup,
+                        (PTSTR) hBitmap) ;
      
      hMenuPopup = CreateMenu () ;
      
@@ -158,12 +158,12 @@ HMENU CreateMyMenu (HINSTANCE hInstance)
      {
           hBitmap = GetBitmapFont (i) ;
           AppendMenu (hMenuPopup, MF_BITMAP, IDM_FONT_COUR + i, 
-                                  (PTSTR) (LONG) hBitmap) ;
+                                  (PTSTR) hBitmap) ;
      }
      
      hBitmap = StretchBitmap (LoadBitmap (hInstance, TEXT ("BitmapFont"))) ;
-     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (int) hMenuPopup,
-                        (PTSTR) (LONG) hBitmap) ;
+     AppendMenu (hMenu, MF_BITMAP | MF_POPUP, (UINT_PTR) hMenuPopup,
+                        (PTSTR) hBitmap) ;
      return hMenu ;
 }
 

@@ -9,12 +9,18 @@ Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x86 = Debug|x86
 		Release|x86 = Release|x86
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Debug|x86.ActiveCfg = Debug|Win32
 		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Debug|x86.Build.0 = Debug|Win32
 		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Release|x86.ActiveCfg = Release|Win32
 		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Release|x86.Build.0 = Release|Win32
+		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Debug|x64.ActiveCfg = Debug|x64
+		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Debug|x64.Build.0 = Debug|x64
+		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Release|x64.ActiveCfg = Release|x64
+		{9DA18AD3-C54E-4C0D-A836-C9ABA8B1B6F9}.Release|x64.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

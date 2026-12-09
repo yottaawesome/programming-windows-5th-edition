@@ -10,7 +10,9 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 
 ## Changes
 
-All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK. I've added a solution file `AllProjects.sln` that aggregates all the projects, allowing you to view everything from one solution rather than opening many different projects. An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed, and a separate crash in Chapter 10's PoePoem sample has also been fixed. I've also updated the projects to remove deprecated compiler options that were causing noisy build warnings. If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
+All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK. I've added a solution file `AllProjects.sln` that aggregates all the projects, allowing you to view everything from one solution rather than opening many different projects. An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed, and a separate crash in Chapter 10's PoePoem sample has also been fixed. I've also updated the projects to remove deprecated compiler options that were causing noisy build warnings. All projects also include an x64 build configuration, allowing you to build the samples for x64 instead of just x86. This required migrating the source code to use the equivalent long pointer functions, macros and casts, but the behaviour should otherwise be unaffected.
+
+If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
 
 ## Considerations
 

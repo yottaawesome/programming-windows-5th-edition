@@ -8,9 +8,15 @@ Source code contained in [Charles Petzold's](https://www.charlespetzold.com/) ex
 
 You'll need Visual Studio 2026 with the _Desktop development with C++_ workload installed. Some samples use MFC, so you'll need to install the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component to build them (MFC is not installed by default in newer versions of Visual Studio). You should then be able to open the `src/AllProjects.sln` solution file and build all the samples.
 
-## Changes
+## Summary of changes
 
-All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK. I've added a solution file `AllProjects.sln` that aggregates all the projects, allowing you to view everything from one solution rather than opening many different projects. An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed, and a separate crash in Chapter 10's PoePoem sample has also been fixed. I've also updated the projects to remove deprecated compiler options that were causing noisy build warnings. All projects also include an x64 build configuration, allowing you to build the samples for x64 instead of just x86. This required migrating the source code to use the equivalent long pointer functions, macros and casts, but the behaviour should otherwise be unaffected.
+* All samples have been updated to use Visual Studio 2026 and retargeted to use the latest Windows SDK.
+* Added a solution file `AllProjects.sln` that aggregates all the projects, allowing you to view everything from one solution rather than opening many different projects.
+* An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed.
+* A crash in Chapter 10's PoePoem sample has also been fixed.
+* I've updated the projects to remove deprecated compiler options that were causing noisy build warnings.
+* All projects now include an x64 build configuration, allowing you to build the samples for x64 instead of just x86. This required migrating the source code to use the equivalent long pointer functions, macros and casts, but the behaviour should otherwise be unaffected.
+* All .c source files have been migrated to .cpp for better compiler support. This required fixing some implicit conversions allowed in C but disallowed in C++.
 
 If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
 

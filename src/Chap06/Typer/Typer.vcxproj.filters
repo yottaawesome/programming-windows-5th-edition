@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Typer.c">
+    <ClCompile Include="Typer.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

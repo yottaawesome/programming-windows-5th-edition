@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "DibSect - Win32 Release" || "$(CFG)" == "DibSect - Win32 Debug"
-SOURCE=.\DibSect.c
+SOURCE=.\DibSect.cpp
 
 "$(INTDIR)\DibSect.obj" : $(SOURCE) "$(INTDIR)"
 

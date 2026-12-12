@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Scramble - Win32 Release" || "$(CFG)" == "Scramble - Win32 Debug"
-SOURCE=.\Scramble.c
+SOURCE=.\Scramble.cpp
 
 "$(INTDIR)\Scramble.obj" : $(SOURCE) "$(INTDIR)"
 

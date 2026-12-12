@@ -243,11 +243,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PopFile.c" />
-    <ClCompile Include="PopFind.c" />
-    <ClCompile Include="PopFont.c" />
-    <ClCompile Include="PopPad.c" />
-    <ClCompile Include="PopPrnt0.c" />
+    <ClCompile Include="PopFile.cpp" />
+    <ClCompile Include="PopFind.cpp" />
+    <ClCompile Include="PopFont.cpp" />
+    <ClCompile Include="PopPad.cpp" />
+    <ClCompile Include="PopPrnt0.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="poppad.ico" />

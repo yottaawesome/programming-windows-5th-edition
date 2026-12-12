@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "head - Win32 Release" || "$(CFG)" == "head - Win32 Debug"
-SOURCE=.\head.c
+SOURCE=.\head.cpp
 
 "$(INTDIR)\head.obj" : $(SOURCE) "$(INTDIR)"
 

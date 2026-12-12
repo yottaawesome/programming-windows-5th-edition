@@ -262,7 +262,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="EdrTest.c" />
+    <ClCompile Include="EdrTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="EdrLib.vcxproj">

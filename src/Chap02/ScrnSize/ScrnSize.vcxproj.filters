@@ -7,7 +7,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ScrnSize.c">
+    <ClCompile Include="ScrnSize.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

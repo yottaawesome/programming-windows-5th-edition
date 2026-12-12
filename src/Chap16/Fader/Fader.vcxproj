@@ -239,8 +239,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\Bounce\PalAnim.c" />
-    <ClCompile Include="Fader.c" />
+    <ClCompile Include="..\Bounce\PalAnim.cpp" />
+    <ClCompile Include="Fader.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

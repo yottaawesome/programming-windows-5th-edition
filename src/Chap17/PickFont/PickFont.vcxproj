@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PickFont.c" />
+    <ClCompile Include="PickFont.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="PickFont.rc" />

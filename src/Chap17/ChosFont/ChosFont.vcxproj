@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ChosFont.c" />
+    <ClCompile Include="ChosFont.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="ChosFont.rc" />

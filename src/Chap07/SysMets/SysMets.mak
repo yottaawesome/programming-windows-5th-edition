@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "SysMets - Win32 Release" || "$(CFG)" == "SysMets - Win32 Debug"
-SOURCE=.\SysMets.c
+SOURCE=.\SysMets.cpp
 
 "$(INTDIR)\SysMets.obj" : $(SOURCE) "$(INTDIR)"
 

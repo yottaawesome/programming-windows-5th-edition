@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="NoPopups.c" />
+    <ClCompile Include="NoPopups.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="NoPopups.rc" />

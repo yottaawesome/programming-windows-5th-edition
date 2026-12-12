@@ -248,7 +248,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="StrLib.c" />
+    <ClCompile Include="StrLib.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="StrLib.h" />

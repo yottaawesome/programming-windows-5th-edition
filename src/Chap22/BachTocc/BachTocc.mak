@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BachTocc - Win32 Release" || "$(CFG)" == "BachTocc - Win32 Debug"
-SOURCE=.\BachTocc.c
+SOURCE=.\BachTocc.cpp
 
 "$(INTDIR)\BachTocc.obj" : $(SOURCE) "$(INTDIR)"
 

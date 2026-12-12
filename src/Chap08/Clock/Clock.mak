@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Clock - Win32 Release" || "$(CFG)" == "Clock - Win32 Debug"
-SOURCE=.\Clock.c
+SOURCE=.\Clock.cpp
 
 "$(INTDIR)\Clock.obj" : $(SOURCE) "$(INTDIR)"
 

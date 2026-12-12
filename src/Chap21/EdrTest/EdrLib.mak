@@ -149,7 +149,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "EdrLib - Win32 Release" || "$(CFG)" == "EdrLib - Win32 Debug"
-SOURCE=.\EdrLib.c
+SOURCE=.\EdrLib.cpp
 
 "$(INTDIR)\EdrLib.obj" : $(SOURCE) "$(INTDIR)"
 

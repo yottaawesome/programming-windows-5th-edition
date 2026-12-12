@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="BitMask.c" />
+    <ClCompile Include="BitMask.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="BitMask.rc" />

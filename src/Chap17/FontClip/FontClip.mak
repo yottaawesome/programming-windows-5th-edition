@@ -159,18 +159,18 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "FontClip - Win32 Release" || "$(CFG)" == "FontClip - Win32 Debug"
-SOURCE=..\EzTest\EzFont.c
+SOURCE=..\EzTest\EzFont.cpp
 
 "$(INTDIR)\EzFont.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=.\FontClip.c
+SOURCE=.\FontClip.cpp
 
 "$(INTDIR)\FontClip.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=..\EZTest\FontDemo.c
+SOURCE=..\EZTest\FontDemo.cpp
 
 "$(INTDIR)\FontDemo.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)

@@ -239,9 +239,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\EZTest\EZFont.c" />
-    <ClCompile Include="..\EZTest\FontDemo.c" />
-    <ClCompile Include="FontRot.c" />
+    <ClCompile Include="..\EZTest\EZFont.cpp" />
+    <ClCompile Include="..\EZTest\FontDemo.cpp" />
+    <ClCompile Include="FontRot.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="..\EZTest\FontDemo.rc">

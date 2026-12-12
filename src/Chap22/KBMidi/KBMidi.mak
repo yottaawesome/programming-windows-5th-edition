@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "KBMidi - Win32 Release" || "$(CFG)" == "KBMidi - Win32 Debug"
-SOURCE=.\KBMidi.c
+SOURCE=.\KBMidi.cpp
 
 "$(INTDIR)\KBMidi.obj" : $(SOURCE) "$(INTDIR)"
 

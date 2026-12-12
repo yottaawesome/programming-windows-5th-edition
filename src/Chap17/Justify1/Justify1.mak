@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Justify1 - Win32 Release" || "$(CFG)" == "Justify1 - Win32 Debug"
-SOURCE=.\Justify1.c
+SOURCE=.\Justify1.cpp
 
 "$(INTDIR)\Justify1.obj" : $(SOURCE) "$(INTDIR)"
 

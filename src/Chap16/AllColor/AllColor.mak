@@ -149,12 +149,12 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "AllColor - Win32 Release" || "$(CFG)" == "AllColor - Win32 Debug"
-SOURCE=.\AllColor.c
+SOURCE=.\AllColor.cpp
 
 "$(INTDIR)\AllColor.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=..\Bounce\PalAnim.c
+SOURCE=..\Bounce\PalAnim.cpp
 
 "$(INTDIR)\PalAnim.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)

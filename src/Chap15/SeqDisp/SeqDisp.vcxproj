@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="SeqDisp.c" />
+    <ClCompile Include="SeqDisp.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="SeqDisp.rc" />

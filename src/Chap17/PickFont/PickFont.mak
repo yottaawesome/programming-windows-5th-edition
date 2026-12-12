@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PickFont - Win32 Release" || "$(CFG)" == "PickFont - Win32 Debug"
-SOURCE=.\PickFont.c
+SOURCE=.\PickFont.cpp
 
 "$(INTDIR)\PickFont.obj" : $(SOURCE) "$(INTDIR)"
 

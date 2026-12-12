@@ -243,7 +243,7 @@
     <Image Include="Editlabl.bmp" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="GrafMenu.c" />
+    <ClCompile Include="GrafMenu.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="GrafMenu.rc" />

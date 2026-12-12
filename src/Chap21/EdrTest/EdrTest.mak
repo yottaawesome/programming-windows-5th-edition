@@ -196,7 +196,7 @@ LINK32_OBJS= \
 
 !ENDIF 
 
-SOURCE=.\EdrTest.c
+SOURCE=.\EdrTest.cpp
 
 "$(INTDIR)\EdrTest.obj" : $(SOURCE) "$(INTDIR)"
 

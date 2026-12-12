@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "HelloBit - Win32 Release" || "$(CFG)" == "HelloBit - Win32 Debug"
-SOURCE=.\HelloBit.c
+SOURCE=.\HelloBit.cpp
 
 "$(INTDIR)\HelloBit.obj" : $(SOURCE) "$(INTDIR)"
 

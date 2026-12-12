@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Bounce - Win32 Release" || "$(CFG)" == "Bounce - Win32 Debug"
-SOURCE=.\Bounce.c
+SOURCE=.\Bounce.cpp
 
 "$(INTDIR)\Bounce.obj" : $(SOURCE) "$(INTDIR)"
 

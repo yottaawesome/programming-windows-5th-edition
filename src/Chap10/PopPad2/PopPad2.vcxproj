@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PopPad2.c" />
+    <ClCompile Include="PopPad2.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="poppad2.ico" />

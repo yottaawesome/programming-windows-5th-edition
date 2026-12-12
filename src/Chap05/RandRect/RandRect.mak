@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "RandRect - Win32 Release" || "$(CFG)" == "RandRect - Win32 Debug"
-SOURCE=.\RandRect.c
+SOURCE=.\RandRect.cpp
 
 "$(INTDIR)\RandRect.obj" : $(SOURCE) "$(INTDIR)"
 

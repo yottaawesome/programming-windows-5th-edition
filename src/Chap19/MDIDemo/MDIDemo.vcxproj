@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="MDIDemo.c" />
+    <ClCompile Include="MDIDemo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="MDIDemo.rc" />

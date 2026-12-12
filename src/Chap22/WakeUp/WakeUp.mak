@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "WakeUp - Win32 Release" || "$(CFG)" == "WakeUp - Win32 Debug"
-SOURCE=.\WakeUp.c
+SOURCE=.\WakeUp.cpp
 
 "$(INTDIR)\WakeUp.obj" : $(SOURCE) "$(INTDIR)"
 

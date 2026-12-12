@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="EmfView.c" />
+    <ClCompile Include="EmfView.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="EmfView.rc" />

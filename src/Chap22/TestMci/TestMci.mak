@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "TestMci - Win32 Release" || "$(CFG)" == "TestMci - Win32 Debug"
-SOURCE=.\TestMci.c
+SOURCE=.\TestMci.cpp
 
 "$(INTDIR)\TestMci.obj" : $(SOURCE) "$(INTDIR)"
 

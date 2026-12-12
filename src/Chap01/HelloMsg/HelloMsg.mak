@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "HelloMsg - Win32 Release" || "$(CFG)" == "HelloMsg - Win32 Debug"
-SOURCE=.\HelloMsg.c
+SOURCE=.\HelloMsg.cpp
 
 "$(INTDIR)\HelloMsg.obj" : $(SOURCE) "$(INTDIR)"
 

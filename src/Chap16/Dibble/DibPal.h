@@ -1,5 +1,5 @@
 /*-----------------------------------
-   DIBPAL.H header file for DIBPAL.C
+   DIBPAL.H header file for DIBPAL.cpp
   -----------------------------------*/
 
 HPALETTE DibPalDibTable (HDIB hdib) ;

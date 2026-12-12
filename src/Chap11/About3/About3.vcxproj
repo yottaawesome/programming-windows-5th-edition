@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="About3.c" />
+    <ClCompile Include="About3.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="About3.rc" />

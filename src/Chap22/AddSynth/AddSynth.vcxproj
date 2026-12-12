@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="AddSynth.c" />
+    <ClCompile Include="AddSynth.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AddSynth.h" />

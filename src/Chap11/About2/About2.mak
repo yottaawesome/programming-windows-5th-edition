@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "About2 - Win32 Release" || "$(CFG)" == "About2 - Win32 Debug"
-SOURCE=.\About2.c
+SOURCE=.\About2.cpp
 
 "$(INTDIR)\About2.obj" : $(SOURCE) "$(INTDIR)"
 

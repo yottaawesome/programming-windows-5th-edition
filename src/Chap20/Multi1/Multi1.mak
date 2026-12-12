@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Multi1 - Win32 Release" || "$(CFG)" == "Multi1 - Win32 Debug"
-SOURCE=.\Multi1.c
+SOURCE=.\Multi1.cpp
 
 "$(INTDIR)\Multi1.obj" : $(SOURCE) "$(INTDIR)"
 

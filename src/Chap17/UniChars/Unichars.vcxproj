@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Unichars.c" />
+    <ClCompile Include="Unichars.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Unichars.rc" />

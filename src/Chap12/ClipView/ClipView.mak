@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ClipView - Win32 Release" || "$(CFG)" == "ClipView - Win32 Debug"
-SOURCE=.\ClipView.c
+SOURCE=.\ClipView.cpp
 
 "$(INTDIR)\ClipView.obj" : $(SOURCE) "$(INTDIR)"
 

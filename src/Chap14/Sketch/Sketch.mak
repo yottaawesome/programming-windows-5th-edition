@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Sketch - Win32 Release" || "$(CFG)" == "Sketch - Win32 Debug"
-SOURCE=.\Sketch.c
+SOURCE=.\Sketch.cpp
 
 "$(INTDIR)\Sketch.obj" : $(SOURCE) "$(INTDIR)"
 

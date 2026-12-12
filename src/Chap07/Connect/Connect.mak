@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Connect - Win32 Release" || "$(CFG)" == "Connect - Win32 Debug"
-SOURCE=.\Connect.c
+SOURCE=.\Connect.cpp
 
 "$(INTDIR)\Connect.obj" : $(SOURCE) "$(INTDIR)"
 

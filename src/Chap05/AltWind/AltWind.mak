@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "AltWind - Win32 Release" || "$(CFG)" == "AltWind - Win32 Debug"
-SOURCE=.\AltWind.c
+SOURCE=.\AltWind.cpp
 
 "$(INTDIR)\AltWind.obj" : $(SOURCE) "$(INTDIR)"
 

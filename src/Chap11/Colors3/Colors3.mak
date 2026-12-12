@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Colors3 - Win32 Release" || "$(CFG)" == "Colors3 - Win32 Debug"
-SOURCE=.\Colors3.c
+SOURCE=.\Colors3.cpp
 
 "$(INTDIR)\Colors3.obj" : $(SOURCE) "$(INTDIR)"
 

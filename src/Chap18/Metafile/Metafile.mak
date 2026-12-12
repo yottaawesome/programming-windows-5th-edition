@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Metafile - Win32 Release" || "$(CFG)" == "Metafile - Win32 Debug"
-SOURCE=.\Metafile.c
+SOURCE=.\Metafile.cpp
 
 "$(INTDIR)\Metafile.obj" : $(SOURCE) "$(INTDIR)"
 

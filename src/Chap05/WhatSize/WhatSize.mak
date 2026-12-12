@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "WhatSize - Win32 Release" || "$(CFG)" == "WhatSize - Win32 Debug"
-SOURCE=.\WhatSize.c
+SOURCE=.\WhatSize.cpp
 
 "$(INTDIR)\WhatSize.obj" : $(SOURCE) "$(INTDIR)"
 

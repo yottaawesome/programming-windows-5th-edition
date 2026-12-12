@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "SysPal2 - Win32 Release" || "$(CFG)" == "SysPal2 - Win32 Debug"
-SOURCE=.\SysPal2.c
+SOURCE=.\SysPal2.cpp
 
 "$(INTDIR)\SysPal2.obj" : $(SOURCE) "$(INTDIR)"
 

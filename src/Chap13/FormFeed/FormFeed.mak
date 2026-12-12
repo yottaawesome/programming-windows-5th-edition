@@ -149,12 +149,12 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "FormFeed - Win32 Release" || "$(CFG)" == "FormFeed - Win32 Debug"
-SOURCE=.\FormFeed.c
+SOURCE=.\FormFeed.cpp
 
 "$(INTDIR)\FormFeed.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=..\Print1\GetPrnDC.c
+SOURCE=..\Print1\GetPrnDC.cpp
 
 "$(INTDIR)\GetPrnDC.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)

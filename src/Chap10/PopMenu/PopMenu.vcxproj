@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PopMenu.c" />
+    <ClCompile Include="PopMenu.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="PopMenu.rc" />

@@ -155,13 +155,13 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ShowDib4 - Win32 Release" || "$(CFG)" == "ShowDib4 - Win32 Debug"
-SOURCE=..\ShowDib3\PackeDib.c
+SOURCE=..\ShowDib3\PackeDib.cpp
 
 "$(INTDIR)\PackeDib.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=.\ShowDib4.c
+SOURCE=.\ShowDib4.cpp
 
 "$(INTDIR)\ShowDib4.obj" : $(SOURCE) "$(INTDIR)"
 

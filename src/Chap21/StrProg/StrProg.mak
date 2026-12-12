@@ -202,7 +202,7 @@ LINK32_OBJS= \
 
 !ENDIF 
 
-SOURCE=.\StrProg.c
+SOURCE=.\StrProg.cpp
 
 "$(INTDIR)\StrProg.obj" : $(SOURCE) "$(INTDIR)"
 

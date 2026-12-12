@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Blowup.c" />
+    <ClCompile Include="Blowup.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Blowup.rc" />

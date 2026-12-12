@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Emf3 - Win32 Release" || "$(CFG)" == "Emf3 - Win32 Debug"
-SOURCE=.\Emf3.c
+SOURCE=.\Emf3.cpp
 
 "$(INTDIR)\Emf3.obj" : $(SOURCE) "$(INTDIR)"
 

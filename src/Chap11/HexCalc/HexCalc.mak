@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "HexCalc - Win32 Release" || "$(CFG)" == "HexCalc - Win32 Debug"
-SOURCE=.\HexCalc.c
+SOURCE=.\HexCalc.cpp
 
 "$(INTDIR)\HexCalc.obj" : $(SOURCE) "$(INTDIR)"
 

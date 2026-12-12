@@ -237,7 +237,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="UpdDemo.c" />
+    <ClCompile Include="UpdDemo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="UpdDemo.rc" />

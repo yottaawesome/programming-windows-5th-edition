@@ -155,12 +155,12 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ShowDib1 - Win32 Release" || "$(CFG)" == "ShowDib1 - Win32 Debug"
-SOURCE=.\DibFile.c
+SOURCE=.\DibFile.cpp
 
 "$(INTDIR)\DibFile.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\ShowDib1.c
+SOURCE=.\ShowDib1.cpp
 
 "$(INTDIR)\ShowDib1.obj" : $(SOURCE) "$(INTDIR)"
 

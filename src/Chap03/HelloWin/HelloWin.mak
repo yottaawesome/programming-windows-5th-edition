@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "HelloWin - Win32 Release" || "$(CFG)" == "HelloWin - Win32 Debug"
-SOURCE=.\Hellowin.c
+SOURCE=.\Hellowin.cpp
 
 "$(INTDIR)\Hellowin.obj" : $(SOURCE) "$(INTDIR)"
 

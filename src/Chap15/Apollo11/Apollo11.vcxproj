@@ -237,8 +237,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\ShowDib1\DibFile.c" />
-    <ClCompile Include="Apollo11.c" />
+    <ClCompile Include="..\ShowDib1\DibFile.cpp" />
+    <ClCompile Include="Apollo11.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="DibFile.h" />

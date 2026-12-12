@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ShowBit - Win32 Release" || "$(CFG)" == "ShowBit - Win32 Debug"
-SOURCE=.\ShowBit.c
+SOURCE=.\ShowBit.cpp
 
 "$(INTDIR)\ShowBit.obj" : $(SOURCE) "$(INTDIR)"
 

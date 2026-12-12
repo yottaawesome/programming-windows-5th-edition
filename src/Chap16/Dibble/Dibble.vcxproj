@@ -243,10 +243,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Dibble.c" />
-    <ClCompile Include="DibConv.c" />
-    <ClCompile Include="DibHelp.c" />
-    <ClCompile Include="DibPal.c" />
+    <ClCompile Include="Dibble.cpp" />
+    <ClCompile Include="DibConv.cpp" />
+    <ClCompile Include="DibHelp.cpp" />
+    <ClCompile Include="DibPal.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Dibble.rc" />

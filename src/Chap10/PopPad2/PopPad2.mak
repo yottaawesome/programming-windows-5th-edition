@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PopPad2 - Win32 Release" || "$(CFG)" == "PopPad2 - Win32 Debug"
-SOURCE=.\PopPad2.c
+SOURCE=.\PopPad2.cpp
 
 "$(INTDIR)\PopPad2.obj" : $(SOURCE) "$(INTDIR)"
 

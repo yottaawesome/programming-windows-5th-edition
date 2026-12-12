@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "AddSynth - Win32 Release" || "$(CFG)" == "AddSynth - Win32 Debug"
-SOURCE=.\AddSynth.c
+SOURCE=.\AddSynth.cpp
 
 "$(INTDIR)\AddSynth.obj" : $(SOURCE) "$(INTDIR)"
 

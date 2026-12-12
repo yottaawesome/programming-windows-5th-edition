@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Checker4 - Win32 Release" || "$(CFG)" == "Checker4 - Win32 Debug"
-SOURCE=.\Checker4.c
+SOURCE=.\Checker4.cpp
 
 "$(INTDIR)\Checker4.obj" : $(SOURCE) "$(INTDIR)"
 

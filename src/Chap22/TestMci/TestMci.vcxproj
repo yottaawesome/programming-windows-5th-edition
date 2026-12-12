@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="TestMci.c" />
+    <ClCompile Include="TestMci.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="TestMci.rc" />

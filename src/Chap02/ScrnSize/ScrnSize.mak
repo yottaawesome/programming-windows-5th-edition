@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ScrnSize - Win32 Release" || "$(CFG)" == "ScrnSize - Win32 Debug"
-SOURCE=.\ScrnSize.c
+SOURCE=.\ScrnSize.cpp
 
 "$(INTDIR)\ScrnSize.obj" : $(SOURCE) "$(INTDIR)"
 

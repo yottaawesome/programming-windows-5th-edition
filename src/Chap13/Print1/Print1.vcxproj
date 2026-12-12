@@ -239,9 +239,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="GetPrnDC.c" />
-    <ClCompile Include="Print.c" />
-    <ClCompile Include="Print1.c" />
+    <ClCompile Include="GetPrnDC.cpp" />
+    <ClCompile Include="Print.cpp" />
+    <ClCompile Include="Print1.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

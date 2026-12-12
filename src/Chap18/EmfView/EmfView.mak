@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "EmfView - Win32 Release" || "$(CFG)" == "EmfView - Win32 Debug"
-SOURCE=.\EmfView.c
+SOURCE=.\EmfView.cpp
 
 "$(INTDIR)\EmfView.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -167,22 +167,22 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PopPad3 - Win32 Release" || "$(CFG)" == "PopPad3 - Win32 Debug"
-SOURCE=.\PopFile.c
+SOURCE=.\PopFile.cpp
 
 "$(INTDIR)\PopFile.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\PopFind.c
+SOURCE=.\PopFind.cpp
 
 "$(INTDIR)\PopFind.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\PopFont.c
+SOURCE=.\PopFont.cpp
 
 "$(INTDIR)\PopFont.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\PopPad.c
+SOURCE=.\PopPad.cpp
 
 "$(INTDIR)\PopPad.obj" : $(SOURCE) "$(INTDIR)"
 
@@ -193,7 +193,7 @@ SOURCE=.\poppad.rc
 	$(RSC) $(RSC_PROJ) $(SOURCE)
 
 
-SOURCE=.\PopPrnt0.c
+SOURCE=.\PopPrnt0.cpp
 
 "$(INTDIR)\PopPrnt0.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "GrafMenu - Win32 Release" || "$(CFG)" == "GrafMenu - Win32 Debug"
-SOURCE=.\GrafMenu.c
+SOURCE=.\GrafMenu.cpp
 
 "$(INTDIR)\GrafMenu.obj" : $(SOURCE) "$(INTDIR)"
 

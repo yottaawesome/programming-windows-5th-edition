@@ -243,9 +243,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Drum.c" />
-    <ClCompile Include="DrumFile.c" />
-    <ClCompile Include="DrumTime.c" />
+    <ClCompile Include="Drum.cpp" />
+    <ClCompile Include="DrumFile.cpp" />
+    <ClCompile Include="DrumTime.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="drum.ico" />

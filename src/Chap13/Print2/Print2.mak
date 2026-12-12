@@ -153,19 +153,19 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Print2 - Win32 Release" || "$(CFG)" == "Print2 - Win32 Debug"
-SOURCE=..\Print1\GetPrnDC.c
+SOURCE=..\Print1\GetPrnDC.cpp
 
 "$(INTDIR)\GetPrnDC.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=..\Print1\Print.c
+SOURCE=..\Print1\Print.cpp
 
 "$(INTDIR)\Print.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=.\Print2.c
+SOURCE=.\Print2.cpp
 
 "$(INTDIR)\Print2.obj" : $(SOURCE) "$(INTDIR)"
 

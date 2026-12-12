@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BlokOut1 - Win32 Release" || "$(CFG)" == "BlokOut1 - Win32 Debug"
-SOURCE=.\BlokOut1.c
+SOURCE=.\BlokOut1.cpp
 
 "$(INTDIR)\BlokOut1.obj" : $(SOURCE) "$(INTDIR)"
 

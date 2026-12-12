@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Beeper1 - Win32 Release" || "$(CFG)" == "Beeper1 - Win32 Debug"
-SOURCE=.\Beeper1.c
+SOURCE=.\Beeper1.cpp
 
 "$(INTDIR)\Beeper1.obj" : $(SOURCE) "$(INTDIR)"
 

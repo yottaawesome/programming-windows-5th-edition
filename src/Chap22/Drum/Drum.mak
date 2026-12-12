@@ -159,7 +159,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Drum - Win32 Release" || "$(CFG)" == "Drum - Win32 Debug"
-SOURCE=.\Drum.c
+SOURCE=.\Drum.cpp
 
 "$(INTDIR)\Drum.obj" : $(SOURCE) "$(INTDIR)"
 
@@ -170,12 +170,12 @@ SOURCE=.\Drum.rc
 	$(RSC) $(RSC_PROJ) $(SOURCE)
 
 
-SOURCE=.\DrumFile.c
+SOURCE=.\DrumFile.cpp
 
 "$(INTDIR)\DrumFile.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\DrumTime.c
+SOURCE=.\DrumTime.cpp
 
 "$(INTDIR)\DrumTime.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -239,8 +239,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\ShowDib3\PackeDib.c" />
-    <ClCompile Include="ShowDib5.c" />
+    <ClCompile Include="..\ShowDib3\PackeDib.cpp" />
+    <ClCompile Include="ShowDib5.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="ShowDib5.rc" />

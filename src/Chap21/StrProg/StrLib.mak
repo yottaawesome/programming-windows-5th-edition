@@ -149,7 +149,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "StrLib - Win32 Release" || "$(CFG)" == "StrLib - Win32 Debug"
-SOURCE=.\StrLib.c
+SOURCE=.\StrLib.cpp
 
 "$(INTDIR)\StrLib.obj" : $(SOURCE) "$(INTDIR)"
 

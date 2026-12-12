@@ -163,7 +163,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Dibble - Win32 Release" || "$(CFG)" == "Dibble - Win32 Debug"
-SOURCE=.\Dibble.c
+SOURCE=.\Dibble.cpp
 
 "$(INTDIR)\Dibble.obj" : $(SOURCE) "$(INTDIR)"
 
@@ -174,17 +174,17 @@ SOURCE=.\Dibble.rc
 	$(RSC) $(RSC_PROJ) $(SOURCE)
 
 
-SOURCE=.\DibConv.c
+SOURCE=.\DibConv.cpp
 
 "$(INTDIR)\DibConv.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\DibHelp.c
+SOURCE=.\DibHelp.cpp
 
 "$(INTDIR)\DibHelp.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\DibPal.c
+SOURCE=.\DibPal.cpp
 
 "$(INTDIR)\DibPal.obj" : $(SOURCE) "$(INTDIR)"
 

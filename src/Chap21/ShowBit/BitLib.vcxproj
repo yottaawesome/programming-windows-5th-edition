@@ -248,7 +248,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="BitLib.c" />
+    <ClCompile Include="BitLib.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="BitLib.rc" />

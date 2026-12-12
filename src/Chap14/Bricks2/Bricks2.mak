@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Bricks2 - Win32 Release" || "$(CFG)" == "Bricks2 - Win32 Debug"
-SOURCE=.\Bricks2.c
+SOURCE=.\Bricks2.cpp
 
 "$(INTDIR)\Bricks2.obj" : $(SOURCE) "$(INTDIR)"
 

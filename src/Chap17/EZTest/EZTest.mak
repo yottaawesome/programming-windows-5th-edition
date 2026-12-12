@@ -159,17 +159,17 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "EZTest - Win32 Release" || "$(CFG)" == "EZTest - Win32 Debug"
-SOURCE=.\EZFont.c
+SOURCE=.\EZFont.cpp
 
 "$(INTDIR)\EZFont.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\EZTest.c
+SOURCE=.\EZTest.cpp
 
 "$(INTDIR)\EZTest.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=.\FontDemo.c
+SOURCE=.\FontDemo.cpp
 
 "$(INTDIR)\FontDemo.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "DibHeads - Win32 Release" || "$(CFG)" == "DibHeads - Win32 Debug"
-SOURCE=.\DibHeads.c
+SOURCE=.\DibHeads.cpp
 
 "$(INTDIR)\DibHeads.obj" : $(SOURCE) "$(INTDIR)"
 

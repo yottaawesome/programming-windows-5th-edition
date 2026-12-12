@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BitBlt - Win32 Release" || "$(CFG)" == "BitBlt - Win32 Debug"
-SOURCE=.\BitBlt.c
+SOURCE=.\BitBlt.cpp
 
 "$(INTDIR)\BitBlt.obj" : $(SOURCE) "$(INTDIR)"
 

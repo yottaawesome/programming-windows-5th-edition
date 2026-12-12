@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Grays2 - Win32 Release" || "$(CFG)" == "Grays2 - Win32 Debug"
-SOURCE=.\Grays2.c
+SOURCE=.\Grays2.cpp
 
 "$(INTDIR)\Grays2.obj" : $(SOURCE) "$(INTDIR)"
 

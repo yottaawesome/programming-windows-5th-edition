@@ -157,7 +157,7 @@ SOURCE=.\Record.rc
 	$(RSC) $(RSC_PROJ) $(SOURCE)
 
 
-SOURCE=.\Record1.c
+SOURCE=.\Record1.cpp
 
 "$(INTDIR)\Record1.obj" : $(SOURCE) "$(INTDIR)"
 

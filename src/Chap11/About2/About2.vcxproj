@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="About2.c" />
+    <ClCompile Include="About2.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="About2.ico" />

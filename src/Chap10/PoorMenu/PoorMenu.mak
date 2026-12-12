@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PoorMenu - Win32 Release" || "$(CFG)" == "PoorMenu - Win32 Debug"
-SOURCE=.\PoorMenu.c
+SOURCE=.\PoorMenu.cpp
 
 "$(INTDIR)\PoorMenu.obj" : $(SOURCE) "$(INTDIR)"
 

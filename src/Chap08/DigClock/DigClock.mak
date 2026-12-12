@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "DigClock - Win32 Release" || "$(CFG)" == "DigClock - Win32 Debug"
-SOURCE=.\DigClock.c
+SOURCE=.\DigClock.cpp
 
 "$(INTDIR)\DigClock.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Bezier - Win32 Release" || "$(CFG)" == "Bezier - Win32 Debug"
-SOURCE=.\Bezier.c
+SOURCE=.\Bezier.cpp
 
 "$(INTDIR)\Bezier.obj" : $(SOURCE) "$(INTDIR)"
 

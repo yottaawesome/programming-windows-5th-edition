@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="MenuDemo.c" />
+    <ClCompile Include="MenuDemo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="MenuDemo.rc" />

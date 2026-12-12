@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Unichars - Win32 Release" || "$(CFG)" == "Unichars - Win32 Debug"
-SOURCE=.\Unichars.c
+SOURCE=.\Unichars.cpp
 
 "$(INTDIR)\Unichars.obj" : $(SOURCE) "$(INTDIR)"
 

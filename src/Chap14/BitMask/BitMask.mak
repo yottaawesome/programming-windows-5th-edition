@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BitMask - Win32 Release" || "$(CFG)" == "BitMask - Win32 Debug"
-SOURCE=.\BitMask.c
+SOURCE=.\BitMask.cpp
 
 "$(INTDIR)\BitMask.obj" : $(SOURCE) "$(INTDIR)"
 

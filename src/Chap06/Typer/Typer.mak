@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Typer - Win32 Release" || "$(CFG)" == "Typer - Win32 Debug"
-SOURCE=.\Typer.c
+SOURCE=.\Typer.cpp
 
 "$(INTDIR)\Typer.obj" : $(SOURCE) "$(INTDIR)"
 

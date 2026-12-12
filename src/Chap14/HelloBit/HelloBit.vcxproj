@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="HelloBit.c" />
+    <ClCompile Include="HelloBit.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="HelloBit.rc" />

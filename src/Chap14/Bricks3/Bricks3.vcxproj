@@ -242,7 +242,7 @@
     <Image Include="Bricks.bmp" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Bricks3.c" />
+    <ClCompile Include="Bricks3.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Bricks3.rc" />

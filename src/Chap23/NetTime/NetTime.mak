@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "NetTime - Win32 Release" || "$(CFG)" == "NetTime - Win32 Debug"
-SOURCE=.\NetTime.c
+SOURCE=.\NetTime.cpp
 
 "$(INTDIR)\NetTime.obj" : $(SOURCE) "$(INTDIR)"
 

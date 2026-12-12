@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Colors2.c" />
+    <ClCompile Include="Colors2.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Colors2.rc" />

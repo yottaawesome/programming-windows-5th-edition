@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BigJob2 - Win32 Release" || "$(CFG)" == "BigJob2 - Win32 Debug"
-SOURCE=.\BigJob2.c
+SOURCE=.\BigJob2.cpp
 
 "$(INTDIR)\BigJob2.obj" : $(SOURCE) "$(INTDIR)"
 

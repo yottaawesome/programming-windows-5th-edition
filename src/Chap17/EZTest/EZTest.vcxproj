@@ -239,9 +239,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="EZFont.c" />
-    <ClCompile Include="EZTest.c" />
-    <ClCompile Include="FontDemo.c" />
+    <ClCompile Include="EZFont.cpp" />
+    <ClCompile Include="EZTest.cpp" />
+    <ClCompile Include="FontDemo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="EZFont.h" />

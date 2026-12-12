@@ -149,12 +149,12 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Apollo11 - Win32 Release" || "$(CFG)" == "Apollo11 - Win32 Debug"
-SOURCE=.\Apollo11.c
+SOURCE=.\Apollo11.cpp
 
 "$(INTDIR)\Apollo11.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=..\ShowDib1\DibFile.c
+SOURCE=..\ShowDib1\DibFile.cpp
 
 "$(INTDIR)\DibFile.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)

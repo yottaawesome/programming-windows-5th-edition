@@ -159,13 +159,13 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "FontRot - Win32 Release" || "$(CFG)" == "FontRot - Win32 Debug"
-SOURCE=..\EZTest\EZFont.c
+SOURCE=..\EZTest\EZFont.cpp
 
 "$(INTDIR)\EZFont.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=..\EZTest\FontDemo.c
+SOURCE=..\EZTest\FontDemo.cpp
 
 "$(INTDIR)\FontDemo.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
@@ -189,7 +189,7 @@ SOURCE=..\EZTest\FontDemo.rc
 
 !ENDIF 
 
-SOURCE=.\FontRot.c
+SOURCE=.\FontRot.cpp
 
 "$(INTDIR)\FontRot.obj" : $(SOURCE) "$(INTDIR)"
 

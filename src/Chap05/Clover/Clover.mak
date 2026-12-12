@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Clover - Win32 Release" || "$(CFG)" == "Clover - Win32 Debug"
-SOURCE=.\Clover.c
+SOURCE=.\Clover.cpp
 
 "$(INTDIR)\Clover.obj" : $(SOURCE) "$(INTDIR)"
 

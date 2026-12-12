@@ -242,7 +242,7 @@
     <ClInclude Include="SysMets.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="SysMets1.c" />
+    <ClCompile Include="SysMets1.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

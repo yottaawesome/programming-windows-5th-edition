@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Environ - Win32 Release" || "$(CFG)" == "Environ - Win32 Debug"
-SOURCE=.\Environ.c
+SOURCE=.\Environ.cpp
 
 "$(INTDIR)\Environ.obj" : $(SOURCE) "$(INTDIR)"
 

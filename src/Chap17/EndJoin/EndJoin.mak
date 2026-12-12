@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "EndJoin - Win32 Release" || "$(CFG)" == "EndJoin - Win32 Debug"
-SOURCE=.\EndJoin.c
+SOURCE=.\EndJoin.cpp
 
 "$(INTDIR)\EndJoin.obj" : $(SOURCE) "$(INTDIR)"
 

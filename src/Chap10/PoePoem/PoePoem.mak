@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PoePoem - Win32 Release" || "$(CFG)" == "PoePoem - Win32 Debug"
-SOURCE=.\PoePoem.c
+SOURCE=.\PoePoem.cpp
 
 "$(INTDIR)\PoePoem.obj" : $(SOURCE) "$(INTDIR)"
 

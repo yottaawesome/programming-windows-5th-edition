@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "StokFont - Win32 Release" || "$(CFG)" == "StokFont - Win32 Debug"
-SOURCE=.\StokFont.c
+SOURCE=.\StokFont.cpp
 
 "$(INTDIR)\StokFont.obj" : $(SOURCE) "$(INTDIR)"
 

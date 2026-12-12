@@ -239,9 +239,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\Print1\GetPrnDC.c" />
-    <ClCompile Include="..\Print1\Print.c" />
-    <ClCompile Include="Print3.c" />
+    <ClCompile Include="..\Print1\GetPrnDC.cpp" />
+    <ClCompile Include="..\Print1\Print.cpp" />
+    <ClCompile Include="Print3.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Print.rc" />

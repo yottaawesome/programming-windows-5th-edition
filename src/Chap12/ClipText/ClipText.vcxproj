@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ClipText.c" />
+    <ClCompile Include="ClipText.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="ClipText.rc" />

@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="DevCaps2.c" />
+    <ClCompile Include="DevCaps2.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="DevCaps2.rc" />

@@ -248,7 +248,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="EdrLib.c" />
+    <ClCompile Include="EdrLib.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="EdrLib.h" />

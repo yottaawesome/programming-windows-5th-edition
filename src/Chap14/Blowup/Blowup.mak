@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Blowup - Win32 Release" || "$(CFG)" == "Blowup - Win32 Debug"
-SOURCE=.\Blowup.c
+SOURCE=.\Blowup.cpp
 
 "$(INTDIR)\Blowup.obj" : $(SOURCE) "$(INTDIR)"
 

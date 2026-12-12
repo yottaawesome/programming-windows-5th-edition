@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Justify1.c" />
+    <ClCompile Include="Justify1.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Justify1.rc" />

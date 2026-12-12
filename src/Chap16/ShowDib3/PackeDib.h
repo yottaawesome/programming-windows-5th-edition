@@ -1,5 +1,5 @@
 /*---------------------------------------
-   PACKEDIB.H header file for PACKEDIB.C
+   PACKEDIB.H header file for PACKEDIB.cpp
   ---------------------------------------*/
 
 #include <windows.h>

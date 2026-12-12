@@ -159,13 +159,13 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "FontOut1 - Win32 Release" || "$(CFG)" == "FontOut1 - Win32 Debug"
-SOURCE=..\EzTest\EzFont.c
+SOURCE=..\EzTest\EzFont.cpp
 
 "$(INTDIR)\EzFont.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=..\EZTest\FontDemo.c
+SOURCE=..\EZTest\FontDemo.cpp
 
 "$(INTDIR)\FontDemo.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
@@ -189,7 +189,7 @@ SOURCE=..\EZTest\FontDemo.rc
 
 !ENDIF 
 
-SOURCE=.\FontOut1.c
+SOURCE=.\FontOut1.cpp
 
 "$(INTDIR)\FontOut1.obj" : $(SOURCE) "$(INTDIR)"
 

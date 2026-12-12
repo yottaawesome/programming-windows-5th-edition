@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "SineWave - Win32 Release" || "$(CFG)" == "SineWave - Win32 Debug"
-SOURCE=.\SineWave.c
+SOURCE=.\SineWave.cpp
 
 "$(INTDIR)\SineWave.obj" : $(SOURCE) "$(INTDIR)"
 

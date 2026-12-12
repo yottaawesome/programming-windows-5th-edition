@@ -239,8 +239,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Emf.c" />
-    <ClCompile Include="Emf8.c" />
+    <ClCompile Include="Emf.cpp" />
+    <ClCompile Include="Emf8.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Emf.rc" />

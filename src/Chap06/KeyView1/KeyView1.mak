@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "KeyView1 - Win32 Release" || "$(CFG)" == "KeyView1 - Win32 Debug"
-SOURCE=.\KeyView1.c
+SOURCE=.\KeyView1.cpp
 
 "$(INTDIR)\KeyView1.obj" : $(SOURCE) "$(INTDIR)"
 

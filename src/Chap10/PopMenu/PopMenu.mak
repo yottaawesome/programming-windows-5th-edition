@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "PopMenu - Win32 Release" || "$(CFG)" == "PopMenu - Win32 Debug"
-SOURCE=.\PopMenu.c
+SOURCE=.\PopMenu.cpp
 
 "$(INTDIR)\PopMenu.obj" : $(SOURCE) "$(INTDIR)"
 

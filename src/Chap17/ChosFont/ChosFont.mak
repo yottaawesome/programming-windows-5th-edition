@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ChosFont - Win32 Release" || "$(CFG)" == "ChosFont - Win32 Debug"
-SOURCE=.\ChosFont.c
+SOURCE=.\ChosFont.cpp
 
 "$(INTDIR)\ChosFont.obj" : $(SOURCE) "$(INTDIR)"
 

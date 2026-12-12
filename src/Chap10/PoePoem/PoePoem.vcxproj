@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="PoePoem.c" />
+    <ClCompile Include="PoePoem.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="poepoem.ico" />

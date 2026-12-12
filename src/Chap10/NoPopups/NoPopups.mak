@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "NoPopups - Win32 Release" || "$(CFG)" == "NoPopups - Win32 Debug"
-SOURCE=.\NoPopups.c
+SOURCE=.\NoPopups.cpp
 
 "$(INTDIR)\NoPopups.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -243,7 +243,7 @@
     <Image Include="icondemo.ico" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="IconDemo.c" />
+    <ClCompile Include="IconDemo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="IconDemo.rc" />

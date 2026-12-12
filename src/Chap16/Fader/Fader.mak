@@ -149,12 +149,12 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Fader - Win32 Release" || "$(CFG)" == "Fader - Win32 Debug"
-SOURCE=.\Fader.c
+SOURCE=.\Fader.cpp
 
 "$(INTDIR)\Fader.obj" : $(SOURCE) "$(INTDIR)"
 
 
-SOURCE=..\Bounce\PalAnim.c
+SOURCE=..\Bounce\PalAnim.cpp
 
 "$(INTDIR)\PalAnim.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)

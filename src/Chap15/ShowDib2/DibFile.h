@@ -1,5 +1,5 @@
 /*----------------------------------------
-   DIBFILE.H -- Header File for DIBFILE.C
+   DIBFILE.H -- Header File for DIBFILE.cpp
   ----------------------------------------*/
 
 void DibFileInitialize (HWND hwnd) ;

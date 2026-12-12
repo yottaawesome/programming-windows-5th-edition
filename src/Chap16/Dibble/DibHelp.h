@@ -1,10 +1,10 @@
 /*-------------------------------------
-   DIBHELP.H header file for DIBHELP.C
+   DIBHELP.H header file for DIBHELP.cpp
   -------------------------------------*/
 
 typedef void * HDIB ;
 
-     // Functions in DIBHELP.C
+     // Functions in DIBHELP.cpp
 
 BOOL DibIsValid (HDIB hdib) ;
 HBITMAP DibBitmapHandle (HDIB hdib) ;

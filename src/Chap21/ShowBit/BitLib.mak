@@ -155,7 +155,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BitLib - Win32 Release" || "$(CFG)" == "BitLib - Win32 Debug"
-SOURCE=.\BitLib.c
+SOURCE=.\BitLib.cpp
 
 "$(INTDIR)\BitLib.obj" : $(SOURCE) "$(INTDIR)"
 

@@ -169,7 +169,7 @@ SOURCE=..\Record1\Record.rc
 
 !ENDIF 
 
-SOURCE=.\Record2.c
+SOURCE=.\Record2.cpp
 
 "$(INTDIR)\Record2.obj" : $(SOURCE) "$(INTDIR)"
 

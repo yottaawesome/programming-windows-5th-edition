@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Stretch - Win32 Release" || "$(CFG)" == "Stretch - Win32 Debug"
-SOURCE=.\Stretch.c
+SOURCE=.\Stretch.cpp
 
 "$(INTDIR)\Stretch.obj" : $(SOURCE) "$(INTDIR)"
 

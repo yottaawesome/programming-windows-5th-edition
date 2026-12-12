@@ -239,8 +239,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\Print1\GetPrnDC.c" />
-    <ClCompile Include="FormFeed.c" />
+    <ClCompile Include="..\Print1\GetPrnDC.cpp" />
+    <ClCompile Include="FormFeed.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

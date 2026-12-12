@@ -262,7 +262,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="StrProg.c" />
+    <ClCompile Include="StrProg.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="StrProg.rc" />

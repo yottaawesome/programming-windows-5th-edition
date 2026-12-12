@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "OwnDraw - Win32 Release" || "$(CFG)" == "OwnDraw - Win32 Debug"
-SOURCE=.\OwnDraw.c
+SOURCE=.\OwnDraw.cpp
 
 "$(INTDIR)\OwnDraw.obj" : $(SOURCE) "$(INTDIR)"
 

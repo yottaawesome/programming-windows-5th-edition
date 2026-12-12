@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "RndRctMT - Win32 Release" || "$(CFG)" == "RndRctMT - Win32 Debug"
-SOURCE=.\RndRctMT.c
+SOURCE=.\RndRctMT.cpp
 
 "$(INTDIR)\RndRctMT.obj" : $(SOURCE) "$(INTDIR)"
 

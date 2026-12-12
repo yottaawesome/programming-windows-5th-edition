@@ -145,7 +145,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "BtnLook - Win32 Release" || "$(CFG)" == "BtnLook - Win32 Debug"
-SOURCE=.\BtnLook.c
+SOURCE=.\BtnLook.cpp
 
 "$(INTDIR)\BtnLook.obj" : $(SOURCE) "$(INTDIR)"
 

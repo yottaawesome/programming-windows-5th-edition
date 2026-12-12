@@ -179,7 +179,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "DevCaps1 - Win32 Release" || "$(CFG)" == "DevCaps1 - Win32 Debug"
-SOURCE=.\DevCaps1.c
+SOURCE=.\DevCaps1.cpp
 
 "$(INTDIR)\DevCaps1.obj" : $(SOURCE) "$(INTDIR)"
 

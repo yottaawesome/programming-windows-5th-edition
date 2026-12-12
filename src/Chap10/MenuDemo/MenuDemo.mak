@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "MenuDemo - Win32 Release" || "$(CFG)" == "MenuDemo - Win32 Debug"
-SOURCE=.\MenuDemo.c
+SOURCE=.\MenuDemo.cpp
 
 "$(INTDIR)\MenuDemo.obj" : $(SOURCE) "$(INTDIR)"
 

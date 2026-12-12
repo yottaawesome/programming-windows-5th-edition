@@ -155,7 +155,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Emf11 - Win32 Release" || "$(CFG)" == "Emf11 - Win32 Debug"
-SOURCE=..\Emf8\Emf.c
+SOURCE=..\Emf8\Emf.cpp
 
 "$(INTDIR)\Emf.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
@@ -179,7 +179,7 @@ SOURCE=..\Emf8\Emf.rc
 
 !ENDIF 
 
-SOURCE=.\Emf11.c
+SOURCE=.\Emf11.cpp
 
 "$(INTDIR)\Emf11.obj" : $(SOURCE) "$(INTDIR)"
 

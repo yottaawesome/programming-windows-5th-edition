@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "SeqDisp - Win32 Release" || "$(CFG)" == "SeqDisp - Win32 Debug"
-SOURCE=.\SeqDisp.c
+SOURCE=.\SeqDisp.cpp
 
 "$(INTDIR)\SeqDisp.obj" : $(SOURCE) "$(INTDIR)"
 

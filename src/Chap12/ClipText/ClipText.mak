@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "ClipText - Win32 Release" || "$(CFG)" == "ClipText - Win32 Debug"
-SOURCE=.\ClipText.c
+SOURCE=.\ClipText.cpp
 
 "$(INTDIR)\ClipText.obj" : $(SOURCE) "$(INTDIR)"
 

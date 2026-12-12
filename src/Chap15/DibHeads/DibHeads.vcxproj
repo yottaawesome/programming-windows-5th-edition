@@ -239,7 +239,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="DibHeads.c" />
+    <ClCompile Include="DibHeads.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="DibHeads.rc" />

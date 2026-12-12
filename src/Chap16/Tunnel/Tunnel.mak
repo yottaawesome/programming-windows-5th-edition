@@ -149,13 +149,13 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Tunnel - Win32 Release" || "$(CFG)" == "Tunnel - Win32 Debug"
-SOURCE=..\Bounce\PalAnim.c
+SOURCE=..\Bounce\PalAnim.cpp
 
 "$(INTDIR)\PalAnim.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=.\Tunnel.c
+SOURCE=.\Tunnel.cpp
 
 "$(INTDIR)\Tunnel.obj" : $(SOURCE) "$(INTDIR)"
 

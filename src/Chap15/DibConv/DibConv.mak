@@ -151,7 +151,7 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "DibConv - Win32 Release" || "$(CFG)" == "DibConv - Win32 Debug"
-SOURCE=.\DibConv.c
+SOURCE=.\DibConv.cpp
 
 "$(INTDIR)\DibConv.obj" : $(SOURCE) "$(INTDIR)"
 

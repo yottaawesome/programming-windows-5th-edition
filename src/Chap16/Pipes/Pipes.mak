@@ -149,13 +149,13 @@ LINK32_OBJS= \
 
 
 !IF "$(CFG)" == "Pipes - Win32 Release" || "$(CFG)" == "Pipes - Win32 Debug"
-SOURCE=..\Bounce\PalAnim.c
+SOURCE=..\Bounce\PalAnim.cpp
 
 "$(INTDIR)\PalAnim.obj" : $(SOURCE) "$(INTDIR)"
 	$(CPP) $(CPP_PROJ) $(SOURCE)
 
 
-SOURCE=.\Pipes.c
+SOURCE=.\Pipes.cpp
 
 "$(INTDIR)\Pipes.obj" : $(SOURCE) "$(INTDIR)"
 

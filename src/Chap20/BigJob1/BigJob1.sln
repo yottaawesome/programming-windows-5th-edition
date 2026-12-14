@@ -7,16 +7,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BigJob1", "BigJob1.vcxproj"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|x86 = Debug|x86
-		Release|x86 = Release|x86
 		Debug|x64 = Debug|x64
 		Release|x64 = Release|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Debug|x86.ActiveCfg = Debug|Win32
-		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Debug|x86.Build.0 = Debug|Win32
-		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Release|x86.ActiveCfg = Release|Win32
-		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Release|x86.Build.0 = Release|Win32
 		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Debug|x64.ActiveCfg = Debug|x64
 		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Debug|x64.Build.0 = Debug|x64
 		{74A13FD4-251D-4D41-ABA9-7FEE6D662024}.Release|x64.ActiveCfg = Release|x64

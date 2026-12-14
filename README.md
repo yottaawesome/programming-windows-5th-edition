@@ -6,7 +6,7 @@ Source code contained in [Charles Petzold's](https://www.charlespetzold.com/) ex
 
 ## Building
 
-You'll need Visual Studio 2026 with the _Desktop development with C++_ workload installed. Some samples use MFC, so you'll need to install the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component to build them (MFC is not installed by default in newer versions of Visual Studio). You should then be able to open the `src/AllProjects.sln` solution file and build all the samples.
+You'll need Visual Studio 2026 with the _Desktop development with C++_ workload installed. Some samples use MFC, so you'll need to install the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component to build them (MFC is not installed by default in newer versions of Visual Studio). Open `src/AllProjects.sln` to build all the samples for x64.
 
 ## Summary of changes
 
@@ -15,14 +15,14 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 * An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed.
 * A crash in Chapter 10's PoePoem sample has also been fixed.
 * I've updated the projects to remove deprecated compiler options that were causing noisy build warnings.
-* All projects now include an x64 build configuration, allowing you to build the samples for x64 instead of just x86. This required migrating the source code to use the equivalent long pointer functions, macros and casts, but the behaviour should otherwise be unaffected.
+* All projects now target x64 (x86_x64) only. Nobody builds new x86 apps anymore, and Microsoft is gradually phasing out things like WOW64.
 * All .c source files have been migrated to .cpp for better compiler support. This required fixing some implicit conversions allowed in C but disallowed in C++.
 
 If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.
 
 ## Considerations
 
-Most samples still function (credit to Microsoft and their emphasis on backwards compatibility), but some do not, particularly in Chapter 16 due to the requirement of hardware with 256-bit display pallete. Needless to say, decades after these samples were written, such hardware now exists mostly as a historical note of a bygone era in computing. Similarly, these samples were written during the era of 32-bit x86 code, which corresponds to the x86/Win32 configuration in Visual Studio. Of course, 32-bit code is now dead and the Win32/x86 build configuration is largely irrelevant in modern times. This also means the associated `windows.h` macros like `WINAPI` and `CALLBACK` are now pointless, since they have no effect and are ignored in x64 builds. I recommend you use the x64 build configuration I've added.
+Most samples still function (credit to Microsoft and their emphasis on backwards compatibility), but some do not, particularly in Chapter 16 due to the requirement of hardware with 256-bit display pallete. Needless to say, decades after these samples were written, such hardware now exists mostly as a historical note of a bygone era in computing.
 
 Some samples generate deprecation and security warnings upon compilation, and I strongly recommend you heed those warnings if you intend to use any code in production. The main offenders are `GetVersion()` and various unsafe C-string manipulation functions. However, despite backwards compatibility, this is still decades old Win32 code from the era of Windows 98 -- always consult the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes, as some APIs may have since been deprecated, had their behaviour modified, or removed entirely in newer versions of Windows.
 

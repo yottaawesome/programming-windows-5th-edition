@@ -7,16 +7,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ShowDib1", "ShowDib1.vcxpro
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|x86 = Debug|x86
-		Release|x86 = Release|x86
 		Debug|x64 = Debug|x64
 		Release|x64 = Release|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Debug|x86.ActiveCfg = Debug|Win32
-		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Debug|x86.Build.0 = Debug|Win32
-		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Release|x86.ActiveCfg = Release|Win32
-		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Release|x86.Build.0 = Release|Win32
 		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Debug|x64.ActiveCfg = Debug|x64
 		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Debug|x64.Build.0 = Debug|x64
 		{BA715C80-9E49-4CE0-86B5-6631F3D36A3E}.Release|x64.ActiveCfg = Release|x64

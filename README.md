@@ -15,7 +15,7 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 * An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed.
 * A crash in Chapter 10's PoePoem sample has also been fixed.
 * I've updated the projects to remove deprecated compiler options that were causing noisy build warnings.
-* All projects now target x64 (x86_x64) only. Nobody builds new x86 apps anymore, they are firmly in legacy territory, and Microsoft is gradually phasing out things like WOW64. If you really need the old configurations, commit `bc8030d05f326d18e8d4b67236dfcc9c5ff48b0d` is the last commit before these changes.
+* All projects now target x64 (x86_x64) only. Nobody builds new x86 apps anymore, they are firmly in legacy territory, and Microsoft is gradually phasing out things like WOW64. If you really need the old configurations, commit `bc8030d05f326d18e8d4b67236dfcc9c5ff48b0d` was the last commit before these changes were made.
 * All .c source files have been migrated to .cpp for better compiler support. This required fixing some implicit conversions allowed in C but disallowed in C++.
 
 If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` files can be found in the earliest commits of this repo.

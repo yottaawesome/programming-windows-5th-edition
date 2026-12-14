@@ -3,12 +3,7 @@
                 (c) Charles Petzold, 1998
   ----------------------------------------------*/
 
-#include <windows.h>
-
-extern HPALETTE CreateRoutine  (HWND) ;
-extern void     PaintRoutine   (HDC, int, int) ;
-extern void     TimerRoutine   (HDC, HPALETTE) ;
-extern void     DestroyRoutine (HWND, HPALETTE) ;
+#include "PalAnim.h"
 
 LRESULT CALLBACK WndProc (HWND, UINT, WPARAM, LPARAM) ;
 
@@ -60,7 +55,7 @@ int WINAPI WinMain (HINSTANCE hInstance, HINSTANCE hPrevInstance,
      return msg.wParam ;
 }
 
-BOOL CheckDisplay (HWND hwnd)
+static BOOL UsesSystemPalette (HWND hwnd)
 {
      HDC hdc ;
      int iPalSize ;
@@ -69,39 +64,57 @@ BOOL CheckDisplay (HWND hwnd)
      iPalSize = GetDeviceCaps (hdc, SIZEPALETTE) ;
      ReleaseDC (hwnd, hdc) ;
 
-     if (iPalSize != 256)
-     {
-          MessageBox (hwnd, TEXT ("This program requires that the video ")
-                            TEXT ("display mode have a 256-color palette."),
-                      szAppName, MB_ICONERROR) ;
-          return FALSE ;
-     }
-     return TRUE ;
+     return iPalSize == 256 ;
+}
+
+void UpdateAnimationPalette (HDC hdc, HPALETTE hPalette, UINT cEntries,
+                             const PALETTEENTRY * ppe)
+{
+     if (hdc)
+          AnimatePalette (hPalette, 0, cEntries, ppe) ;
+     else
+          SetPaletteEntries (hPalette, 0, cEntries, ppe) ;
+}
+
+static void PaintFrame (HDC hdc, HPALETTE hPalette, int cxClient, int cyClient)
+{
+     SelectPalette (hdc, hPalette, FALSE) ;
+     RealizePalette (hdc) ;
+     PaintRoutine (hdc, cxClient, cyClient) ;
 }
 
 LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
 {
      static HPALETTE hPalette ;
+     static HBITMAP  hBuffer ;
+     static BOOL     bSystemPalette ;
      static int      cxClient, cyClient ;
-     HDC             hdc ;
+     HDC             hdc, hdcMem ;
      PAINTSTRUCT     ps ;
 
      switch (message)
      {
      case WM_CREATE:
-          if (!CheckDisplay (hwnd))
-               return -1 ;
-
+          bSystemPalette = UsesSystemPalette (hwnd) ;
           hPalette = CreateRoutine (hwnd) ;
-          return 0 ;
+          return hPalette ? 0 : -1 ;
      
      case WM_DISPLAYCHANGE:
-          if (!CheckDisplay (hwnd))
-               DestroyWindow (hwnd) ;
-
+          bSystemPalette = UsesSystemPalette (hwnd) ;
+          if (hBuffer)
+          {
+               DeleteObject (hBuffer) ;
+               hBuffer = NULL ;
+          }
+          InvalidateRect (hwnd, NULL, TRUE) ;
           return 0 ;
 
      case WM_SIZE:
+          if (hBuffer)
+          {
+               DeleteObject (hBuffer) ;
+               hBuffer = NULL ;
+          }
           cxClient = LOWORD (lParam) ;
           cyClient = HIWORD (lParam) ;
           return 0 ;
@@ -109,15 +122,38 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
      case WM_PAINT:
           hdc = BeginPaint (hwnd, &ps) ;
 
-          SelectPalette (hdc, hPalette, FALSE) ;
-          RealizePalette (hdc) ;
+          if (!bSystemPalette && cxClient > 0 && cyClient > 0)
+          {
+               if (!hBuffer)
+                    hBuffer = CreateCompatibleBitmap (hdc, cxClient, cyClient) ;
 
-          PaintRoutine (hdc, cxClient, cyClient) ;
+               hdcMem = hBuffer ? CreateCompatibleDC (hdc) : NULL ;
+
+               if (hdcMem)
+               {
+                    SelectObject (hdcMem, hBuffer) ;
+                    PaintFrame (hdcMem, hPalette, cxClient, cyClient) ;
+                    BitBlt (hdc, 0, 0, cxClient, cyClient, hdcMem, 0, 0, SRCCOPY) ;
+                    DeleteDC (hdcMem) ;
+               }
+               else
+                    PaintFrame (hdc, hPalette, cxClient, cyClient) ;
+          }
+          else
+               PaintFrame (hdc, hPalette, cxClient, cyClient) ;
 
           EndPaint (hwnd, &ps) ;
           return 0 ;
 
      case WM_TIMER:
+          if (!bSystemPalette)
+          {
+               // True-color pixels keep their old colors until repainted.
+               TimerRoutine (NULL, hPalette) ;
+               InvalidateRect (hwnd, NULL, FALSE) ;
+               return 0 ;
+          }
+
           hdc = GetDC (hwnd) ;
 
           SelectPalette (hdc, hPalette, FALSE) ;
@@ -128,7 +164,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
           return 0 ;
 
      case WM_QUERYNEWPALETTE:
-          if (!hPalette)
+          if (!bSystemPalette || !hPalette)
                return FALSE ;
 
           hdc = GetDC (hwnd) ;
@@ -140,7 +176,7 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
           return TRUE ;
 
      case WM_PALETTECHANGED:
-          if (!hPalette || (HWND) wParam == hwnd)
+          if (!bSystemPalette || !hPalette || (HWND) wParam == hwnd)
                break ;
 
           hdc = GetDC (hwnd) ;
@@ -152,6 +188,9 @@ LRESULT CALLBACK WndProc (HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam)
           break ;
 
      case WM_DESTROY:
+          if (hBuffer)
+               DeleteObject (hBuffer) ;
+
           DestroyRoutine (hwnd, hPalette) ;
           PostQuitMessage (0) ;
           return 0 ;

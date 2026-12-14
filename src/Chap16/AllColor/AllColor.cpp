@@ -3,7 +3,7 @@
                  (c) Charles Petzold, 1998
   -----------------------------------------*/
 
-#include <windows.h>
+#include "..\Bounce\PalAnim.h"
 
 #define ID_TIMER    1
 
@@ -22,7 +22,8 @@ HPALETTE CreateRoutine (HWND hwnd)
           // Determine the color resolution and set iIncr
 
      hdc = GetDC (hwnd) ;
-     iIncr = 1 << (8 - GetDeviceCaps (hdc, COLORRES) / 3) ;
+     iIncr = GetDeviceCaps (hdc, SIZEPALETTE) == 256 ?
+             1 << (8 - GetDeviceCaps (hdc, COLORRES) / 3) : 1 ;
      ReleaseDC (hwnd, hdc) ;
 
           // Create the logical palette
@@ -64,7 +65,7 @@ void PaintRoutine (HDC hdc, int cxClient, int cyClient)
      hBrush = CreateSolidBrush (PALETTEINDEX (0)) ;
      SetRect (&rect, 0, 0, cxClient, cyClient) ;
      FillRect (hdc, &rect, hBrush) ;
-     DeleteObject (SelectObject (hdc, GetStockObject (WHITE_BRUSH))) ;
+     DeleteObject (hBrush) ;
 
           // Display the RGB value
 
@@ -102,8 +103,9 @@ void TimerRoutine (HDC hdc, HPALETTE hPalette)
 
           // Animate the palette
      
-     AnimatePalette (hPalette, 0, 1, &pe) ;
-     DisplayRGB (hdc, &pe) ;
+     UpdateAnimationPalette (hdc, hPalette, 1, &pe) ;
+     if (hdc)
+          DisplayRGB (hdc, &pe) ;
      return ;
 }
 

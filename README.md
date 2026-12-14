@@ -14,6 +14,7 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 * Added a solution file `AllProjects.sln` that aggregates all the projects, allowing you to view everything from one solution rather than opening many different projects.
 * An invalid free that was causing crashes in Chapter 9's Environ sample has been fixed.
 * A crash in Chapter 10's PoePoem sample has also been fixed.
+* Added a true-color fallback for Chapter 16's `AllColor`, `Bounce`, `Fader`, `Pipes`, and `Tunnel` samples. They redraw from the logical palette on modern displays while retaining native 256-color palette animation.
 * I've updated the projects to remove deprecated compiler options that were causing noisy build warnings.
 * All projects now target x64 (x86_x64) only. Nobody builds new x86 apps anymore, they are firmly in legacy territory, and Microsoft is gradually phasing out things like WOW64. If you really need the old configurations, commit `bc8030d05f326d18e8d4b67236dfcc9c5ff48b0d` was the last commit before these changes were made.
 * All .c source files have been migrated to .cpp for better compiler support. This required fixing some implicit conversions allowed in C but disallowed in C++.
@@ -22,7 +23,7 @@ If you really need them for some reason, the old `*.dep`, `*.dsw`, and `*.dsp` f
 
 ## Considerations
 
-Most samples still function (credit to Microsoft and their emphasis on backwards compatibility), but some do not, particularly in Chapter 16 due to the requirement of hardware with 256-bit display pallete. Needless to say, decades after these samples were written, such hardware now exists mostly as a historical note of a bygone era in computing.
+Most samples still function thanks to Windows backwards compatibility. In Chapter 16, `AllColor`, `Bounce`, `Fader`, `Pipes`, and `Tunnel` use native palette animation on 256-color displays and repaint from the logical palette on true-color displays. `SysPal1`, `SysPal2`, and `SysPal3` still require a live 256-color system palette. To see the original system-palette behavior, use an older Windows environment with an 8-bit display driver and build the samples with a toolchain that targets that version of Windows.
 
 Some samples generate deprecation and security warnings upon compilation, and I strongly recommend you heed those warnings if you intend to use any code in production. The main offenders are `GetVersion()` and various unsafe C-string manipulation functions. However, despite backwards compatibility, this is still decades old Win32 code from the era of Windows 98 -- always consult the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes, as some APIs may have since been deprecated, had their behaviour modified, or removed entirely in newer versions of Windows.
 

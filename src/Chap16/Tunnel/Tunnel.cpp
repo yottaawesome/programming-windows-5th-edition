@@ -3,7 +3,7 @@
                (c) Charles Petzold, 1998
   ---------------------------------------*/
 
-#include <windows.h>
+#include "..\Bounce\PalAnim.h"
 
 #define ID_TIMER 1
 
@@ -80,7 +80,7 @@ void TimerRoutine (HDC hdc, HPALETTE hPalette)
 
      iLevel = (iLevel + 1) % 128 ;
 
-     AnimatePalette (hPalette, 0, 128, plp->palPalEntry + iLevel) ;
+     UpdateAnimationPalette (hdc, hPalette, 128, plp->palPalEntry + iLevel) ;
      return ;
 }
 

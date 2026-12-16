@@ -6,7 +6,7 @@ Source code contained in [Charles Petzold's](https://www.charlespetzold.com/) ex
 
 ## Building
 
-You'll need Visual Studio 2026 with the _Desktop development with C++_ workload installed. Some samples use MFC, so you'll need to install the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component to build them (MFC is not installed by default in newer versions of Visual Studio). Open `src/AllProjects.sln` to build all the samples for x64.
+You'll need Visual Studio 2026 with the _Desktop development with C++_ workload installed. Some samples use MFC, so you'll need to install the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component to build them (MFC is not installed by default in newer versions of Visual Studio). Open `src/AllProjects.sln` to build all the samples for x64. I strongly recommend using the `Show All Files` option in Solution Explorer when exploring the projects with Visual Studio so you can see the actual layout of the source files on disk.
 
 ## Summary of changes
 

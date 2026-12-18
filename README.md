@@ -16,7 +16,7 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 * A crash in Chapter 10's PoePoem sample has also been fixed.
 * Added a true-color fallback for Chapter 16's `AllColor`, `Bounce`, `Fader`, `Pipes`, and `Tunnel` samples. They redraw from the logical palette on modern displays while retaining native 256-color palette animation.
 * I've updated the projects to remove deprecated compiler options that were causing noisy build warnings.
-* All projects now target x64 (x86_x64) only. Nobody builds new x86 apps anymore, they are firmly in legacy territory, and Microsoft is gradually phasing out things like WOW64. If you really need the old configurations, commit `bc8030d05f326d18e8d4b67236dfcc9c5ff48b0d` was the last commit before these changes were made.
+* All projects now target x64 (x86_x64) only. Nobody builds new x86 Windows apps anymore (except maybe malware authors), they are firmly in legacy territory, and Microsoft is gradually phasing out things like WOW64. If you really need the old configurations, commit `bc8030d05f326d18e8d4b67236dfcc9c5ff48b0d` was the last commit before these changes were made.
 * All .c source files have been migrated to .cpp for better compiler support, given MSVC's historically uneven support of the C language. This required fixing some implicit conversions allowed in C but disallowed in C++.
 
 ## Considerations
